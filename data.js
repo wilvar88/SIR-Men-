@@ -13,8 +13,8 @@ window.HOTSPOTS = [
 */
 window.BUTTONS = [
   { x: 88, y: 89, label: "Manual", href: "manuales/MANUAL SIR Gestión ABT.pdf", target: "blank", variant: "ghost" },
-  { x: 5.2, y: 44.9, label: "O",  href: "https://wilvar88.github.io/SIR-3/", target: "self", size: "w100h10", variant: "ghost" },
-  { x: 5.2, y: 49.9, label: "O",  href: "https://wilvar88.github.io/SIR-3/", target: "self", size: "w100h10", variant: "ghost" },
-  { x: 5.2, y: 55.0, label: "O",  href: "https://wilvar88.github.io/SIR-3/", target: "self", size: "w100h10", variant: "ghost" }   // ← usará esa medida exacta  
+  { x: 5.2, y: 44.9, label: "O",  href: "https://wilvar88.github.io/SIR-1/", target: "self", size: "w100h10", variant: "ghost" }, // Agencias
+  { x: 5.2, y: 49.9, label: "O",  href: "https://wilvar88.github.io/SIR-Gesti-n-de-Equipos/", target: "self", size: "w100h10", variant: "ghost" }, // Equipos
+  { x: 5.2, y: 55.0, label: "O",  href: "https://wilvar88.github.io/SIR-Men-ABT/", target: "self", size: "w100h10", variant: "ghost" }   // ABT 
  
 ];
